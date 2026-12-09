@@ -7,7 +7,7 @@ SorterBE 是 Minecraft 基岩版自动整理行为包，TypeScript 编写，用 
 - 工具链：Bun 1.4.4+（包管理、测试、类型检查）；`bun install` / `bun test` / `bepack build`
 - 类型检查走 `bun check`（`bepack.config.ts` 里配置），不需要 `typescript` 依赖
 - 入口 `src/main.ts` → 构建产物 `scripts/`（**勿手改**脚本产物，改 `src/` 后重新构建）
-- 运行时依赖：`@minecraft/server` 2.11.0、`@minecraft/server-ui` 2.3.0、`sapi-pro` 0.4.3-stable（均为精确版本）
+- 运行时依赖：`@minecraft/server` 2.12.0、`@minecraft/server-ui` 2.4.0、`sapi-pro` 0.4.5-stable（均为精确版本）
 - 构建后需要重载/重启服务端才生效，**必须先取得用户同意**
 - 完整开发文档：`docs/development.md`
 

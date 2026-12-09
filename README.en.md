@@ -2,7 +2,7 @@
 
 [中文](README.md) | English
 
-![Requires](https://img.shields.io/badge/Based_on-SAPI_Pro_v0.4.3_stable-blue) ![Support](https://img.shields.io/badge/Supports-MCBE_26.60+-green)
+![Requires](https://img.shields.io/badge/Based_on-SAPI_Pro_v0.4.5_stable-blue) ![Support](https://img.shields.io/badge/Supports-MCBE_26.70+-green)
 
 <img src="screenshot.jpg" width="350px">
 

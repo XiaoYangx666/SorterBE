@@ -599,6 +599,66 @@
             "type": "item",
             "id": "packed_ice",
             "name": "浮冰"
+          },
+          {
+            "uuid": "8cc92a1c-1175-4b74-9520-4a01379bfb37",
+            "type": "item",
+            "id": "brittle_ice",
+            "name": "脆冰"
+          },
+          {
+            "uuid": "c461c445-ebd7-4b89-9a81-510424bc3b8b",
+            "type": "item",
+            "id": "packed_ice_bricks",
+            "name": "浮冰砖"
+          },
+          {
+            "uuid": "6923fd15-9f8b-4f53-8cc8-b04940ae5fe3",
+            "type": "item",
+            "id": "packed_ice_brick_slab",
+            "name": "浮冰砖台阶"
+          },
+          {
+            "uuid": "e8dec916-c569-4007-b861-702d5200b903",
+            "type": "item",
+            "id": "packed_ice_brick_stairs",
+            "name": "浮冰砖楼梯"
+          },
+          {
+            "uuid": "2d94c12a-d17a-435a-8d58-a7fa2e64a9a1",
+            "type": "item",
+            "id": "packed_ice_brick_wall",
+            "name": "浮冰砖墙"
+          },
+          {
+            "uuid": "fdacfa8a-a604-473a-8c2d-3446f5744119",
+            "type": "item",
+            "id": "chiseled_packed_ice",
+            "name": "雕纹浮冰"
+          },
+          {
+            "uuid": "61c3bdab-4111-4368-bca3-bff8d2ae0d56",
+            "type": "item",
+            "id": "snow_bricks",
+            "name": "雪砖"
+          },
+          {
+            "uuid": "7753824a-d2a2-4de1-9126-80af1dfb6713",
+            "type": "item",
+            "id": "snow_brick_slab",
+            "name": "雪砖台阶"
+          },
+          {
+            "uuid": "16477693-346f-45d2-983e-40916faa2a03",
+            "type": "item",
+            "id": "snow_brick_stairs",
+            "name": "雪砖楼梯"
+          },
+          {
+            "uuid": "828ad5b9-060d-4cdd-a120-01902e84e770",
+            "type": "item",
+            "id": "snow_brick_wall",
+            "name": "雪砖墙"
           }
         ],
         "collapsed": true,
@@ -2351,6 +2411,84 @@
             ],
             "collapsed": true,
             "editing": false
+          },
+          {
+            "uuid": "113caa76-330e-4e3e-b707-fefc0d90da15",
+            "type": "item",
+            "id": "calcite",
+            "name": "方解石"
+          },
+          {
+            "uuid": "72135bfb-e908-44f1-9313-94e2920f197b",
+            "type": "item",
+            "id": "calcite_slab",
+            "name": "方解石台阶"
+          },
+          {
+            "uuid": "01e7cd60-5255-4d0b-be2b-7502605467d0",
+            "type": "item",
+            "id": "calcite_stairs",
+            "name": "方解石楼梯"
+          },
+          {
+            "uuid": "3be0c90d-aad8-4c0b-bacf-6d73fc9bbbb0",
+            "type": "item",
+            "id": "calcite_wall",
+            "name": "方解石墙"
+          },
+          {
+            "uuid": "e8d5ca4b-a8a3-4548-9064-9d6f253e494f",
+            "type": "item",
+            "id": "calcite_pillar",
+            "name": "方解石柱"
+          },
+          {
+            "uuid": "94bd8afe-51d7-4813-b55b-1ae5df488d50",
+            "type": "item",
+            "id": "polished_calcite",
+            "name": "磨制方解石"
+          },
+          {
+            "uuid": "9197cd88-f21f-4c5d-b47d-7c0d8177b478",
+            "type": "item",
+            "id": "polished_calcite_slab",
+            "name": "磨制方解石台阶"
+          },
+          {
+            "uuid": "253bbb1e-802d-4760-968c-a164a4ad7cc6",
+            "type": "item",
+            "id": "polished_calcite_stairs",
+            "name": "磨制方解石楼梯"
+          },
+          {
+            "uuid": "0291e784-2206-442a-a2d3-0327caed8804",
+            "type": "item",
+            "id": "polished_calcite_wall",
+            "name": "磨制方解石墙"
+          },
+          {
+            "uuid": "f2fe5a60-39b9-4ab1-9844-dd4709ff34a4",
+            "type": "item",
+            "id": "polished_calcite_bricks",
+            "name": "磨制方解石砖"
+          },
+          {
+            "uuid": "34ad9e75-198a-4d2c-9342-b234e740e977",
+            "type": "item",
+            "id": "polished_calcite_brick_slab",
+            "name": "磨制方解石砖台阶"
+          },
+          {
+            "uuid": "20f8e6a6-1567-4533-a9eb-f4ed9a965f99",
+            "type": "item",
+            "id": "polished_calcite_brick_stairs",
+            "name": "磨制方解石砖楼梯"
+          },
+          {
+            "uuid": "963e3b86-6d95-46cd-8404-b303445a7e1d",
+            "type": "item",
+            "id": "polished_calcite_brick_wall",
+            "name": "磨制方解石砖墙"
           }
         ],
         "collapsed": true,
@@ -2549,6 +2687,30 @@
             "type": "item",
             "id": "chiseled_cinnabar",
             "name": "雕纹朱砂"
+          },
+          {
+            "uuid": "b71172d7-2b72-4fa1-9b08-43f2b97e5762",
+            "type": "item",
+            "id": "polished_cinnabar",
+            "name": "磨制朱砂"
+          },
+          {
+            "uuid": "dd49fe48-ec79-42bf-9b53-9c7cb460dd6a",
+            "type": "item",
+            "id": "polished_cinnabar_stairs",
+            "name": "磨制朱砂楼梯"
+          },
+          {
+            "uuid": "0a48b36a-0a52-49b5-bb0d-3fe87863478f",
+            "type": "item",
+            "id": "polished_cinnabar_slab",
+            "name": "磨制朱砂台阶"
+          },
+          {
+            "uuid": "ecb40f54-176a-414e-a015-880d7465069a",
+            "type": "item",
+            "id": "polished_cinnabar_wall",
+            "name": "磨制朱砂墙"
           },
           {
             "uuid": "dc4392ee-5079-46d9-b5e8-9b4736d59aa8",
@@ -2903,6 +3065,12 @@
             "type": "item",
             "id": "soul_soil",
             "name": "灵魂土"
+          },
+          {
+            "uuid": "1c702c3b-6190-4442-a78c-86f86a74b151",
+            "type": "item",
+            "id": "chiseled_soulshale",
+            "name": "雕纹灵魂页岩"
           },
           {
             "uuid": "cbc84689-f27d-45df-8a9b-0600aa5f187b",
@@ -5667,12 +5835,6 @@
         "name": "滴水石锥"
       },
       {
-        "uuid": "113caa76-330e-4e3e-b707-fefc0d90da15",
-        "type": "item",
-        "id": "calcite",
-        "name": "方解石"
-      },
-      {
         "uuid": "86547400-b0ad-4cfd-9990-cebd1c47c9a6",
         "type": "item",
         "id": "tuff",
@@ -6770,6 +6932,12 @@
         "uuid": "73a20a03-82b8-41d7-a5c7-972fa1cffee9",
         "type": "item",
         "id": "music_disc_bounce",
+        "name": "音乐唱片"
+      },
+      {
+        "uuid": "1a4ed246-de3a-40db-a17e-f704fa7e6976",
+        "type": "item",
+        "id": "music_disc_flurry",
         "name": "音乐唱片"
       },
       {

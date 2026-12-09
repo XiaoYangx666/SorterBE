@@ -4,10 +4,10 @@
   "workspaces": {
     "": {
       "dependencies": {
-        "@minecraft/server": "2.11.0",
-        "@minecraft/server-ui": "2.3.0",
-        "@minecraft/vanilla-data": "1.26.60",
-        "sapi-pro": "0.4.3-stable",
+        "@minecraft/server": "2.12.0",
+        "@minecraft/server-ui": "2.4.0",
+        "@minecraft/vanilla-data": "1.26.70",
+        "sapi-pro": "0.4.5-stable",
       },
       "devDependencies": {
         "@bepack/cli": "^0.1.0-beta.7",
@@ -20,11 +20,11 @@
 
     "@minecraft/common": ["@minecraft/common@1.2.0", "https://registry.npmmirror.com/@minecraft/common/-/common-1.2.0.tgz", {}, "sha512-JdmEq4P3Z/FtoBzhLijFgMSVFnFRrUoLwY8DHHrgtFo0mfLTOLTB1RErYjLMsA6b7BGVNxkX/pfFRiH7QZ0XwQ=="],
 
-    "@minecraft/server": ["@minecraft/server@2.11.0", "https://registry.npmmirror.com/@minecraft/server/-/server-2.11.0.tgz", { "peerDependencies": { "@minecraft/common": "^1.2.0", "@minecraft/vanilla-data": ">=1.20.70" } }, "sha512-w3iTWtltjahU95RSIkGXtFxf9gABY8OGMzruLq5A5WnLbrA2lwwsdA47ymXo0F4z290wuK8lOs9Emsv2yAg4Yg=="],
+    "@minecraft/server": ["@minecraft/server@2.12.0", "https://registry.npmmirror.com/@minecraft/server/-/server-2.12.0.tgz", { "peerDependencies": { "@minecraft/common": "^1.2.0", "@minecraft/vanilla-data": ">=1.20.70" } }, "sha512-w2occc15UEZ0gA4ECQ21x2bC6IhZcr2oV3oG65IddrhfuYevu3jm3Ud1lOjPpadhHPU+KAhkcIz2ZVcNjlxMMQ=="],
 
-    "@minecraft/server-ui": ["@minecraft/server-ui@2.3.0", "https://registry.npmmirror.com/@minecraft/server-ui/-/server-ui-2.3.0.tgz", { "peerDependencies": { "@minecraft/common": "^1.0.0", "@minecraft/server": "^2.0.0" } }, "sha512-ziMm+Vww85F8xblLh3TdeuH79axWvPoaFamhBmaTxQdvjs9CyytMsd0HSCwQNrAqVyJEohD9JqL40RxqSJnLiw=="],
+    "@minecraft/server-ui": ["@minecraft/server-ui@2.4.0", "https://registry.npmmirror.com/@minecraft/server-ui/-/server-ui-2.4.0.tgz", { "peerDependencies": { "@minecraft/common": "^1.0.0", "@minecraft/server": "^2.0.0" } }, "sha512-URtni305a9z1yzTwwCDGluL+qHF5nyIESE1DkA/erdZE4p9bHqNyQf9REfGwvc/5yL9x2WlGmb+ip5xeoyXFaA=="],
 
-    "@minecraft/vanilla-data": ["@minecraft/vanilla-data@1.26.60", "https://registry.npmmirror.com/@minecraft/vanilla-data/-/vanilla-data-1.26.60.tgz", {}, "sha512-6ARh4/fbNRA4XRRrMO3ys0ldO208ipcpyLAf4tpc3KXw/E6EUeaFKuFqJ2ESMQ6sSUUIfK1dNXm9MtFdWj9BPg=="],
+    "@minecraft/vanilla-data": ["@minecraft/vanilla-data@1.26.70", "https://registry.npmmirror.com/@minecraft/vanilla-data/-/vanilla-data-1.26.70.tgz", {}, "sha512-LAAogBCLjHxLHzseAeZffEB8za5eK+vJ6V8H0g5hYjCsDi+9UQR/uFrt3azSMc5nUVEb/S/sqvGrHItNd6Q/xw=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.155.0", "https://registry.npmmirror.com/@oxc-project/types/-/types-0.155.0.tgz", {}, "sha512-SeE8JPwW1xs1tHeNycjUtUBdhorRa8o4jlvjwk49R7/Z291i+4DQa7JJIgOm/TaYQZx+QrPQbVJ/9c8dMIZN8Q=="],
 
@@ -74,7 +74,7 @@
 
     "rolldown": ["rolldown@1.2.15", "https://registry.npmmirror.com/rolldown/-/rolldown-1.2.15.tgz", { "dependencies": { "@oxc-project/types": "=0.155.0", "@rolldown/pluginutils": "^1.0.0" }, "optionalDependencies": { "@rolldown/binding-android-arm-eabi": "1.2.15", "@rolldown/binding-android-arm64": "1.2.15", "@rolldown/binding-darwin-arm64": "1.2.15", "@rolldown/binding-darwin-x64": "1.2.15", "@rolldown/binding-freebsd-x64": "1.2.15", "@rolldown/binding-linux-arm-gnueabihf": "1.2.15", "@rolldown/binding-linux-arm64-gnu": "1.2.15", "@rolldown/binding-linux-arm64-musl": "1.2.15", "@rolldown/binding-linux-ppc64-gnu": "1.2.15", "@rolldown/binding-linux-s390x-gnu": "1.2.15", "@rolldown/binding-linux-x64-gnu": "1.2.15", "@rolldown/binding-linux-x64-musl": "1.2.15", "@rolldown/binding-openharmony-arm64": "1.2.15", "@rolldown/binding-win32-arm64-msvc": "1.2.15", "@rolldown/binding-win32-x64-msvc": "1.2.15" }, "bin": "bin/cli.mjs" }, "sha512-6odND+fel5zVw3I4Yc2e69gvguDnX0CAAGiNDZSq4ik5WUcaLrkD2GLuog0XcODbor31hZ5ayEMgVDno+KPV5g=="],
 
-    "sapi-pro": ["sapi-pro@0.4.3-stable", "https://registry.npmmirror.com/sapi-pro/-/sapi-pro-0.4.3-stable.tgz", { "peerDependencies": { "@minecraft/server": "^2.10.0", "@minecraft/server-ui": "^2.2.0", "@minecraft/vanilla-data": ">=1.26.0" } }, "sha512-+u93eaSgLUSyqvL5cU2buxKQOh3QuuYXnE40Ywewy1Kt7T8fNSZmrpxjg2pzB6tz58loYV9swkogoeC6UJcbSw=="],
+    "sapi-pro": ["sapi-pro@0.4.5-stable", "https://registry.npmmirror.com/sapi-pro/-/sapi-pro-0.4.5-stable.tgz", { "peerDependencies": { "@minecraft/server": "^2.12.0", "@minecraft/server-ui": "^2.4.0", "@minecraft/vanilla-data": ">=1.26.0" } }, "sha512-Bm9Lw3eNzh+d0GNzDpjIJkmFckVJaA/DakskY/RbAXaZUA2X/XjsUxuN6Ja0dh7Z6CsTitSYdWOd3LIwLuhu6w=="],
 
     "undici-types": ["undici-types@7.16.0", "https://registry.npmmirror.com/undici-types/-/undici-types-7.16.0.tgz", {}, "sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw=="],
   }

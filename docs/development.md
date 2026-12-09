@@ -4,8 +4,8 @@
 
 - Bun 1.4.4+（可直接运行 `.ts`）
 - `@bepack/cli` 0.1.0-beta.7（项目本地依赖，`bunx bepack`）
-- ScriptAPI：`@minecraft/server` 2.11.0 / `@minecraft/server-ui` 2.3.0
-- 依赖库：`sapi-pro` 0.4.3-stable
+- ScriptAPI：`@minecraft/server` 2.12.0 / `@minecraft/server-ui` 2.4.0
+- 依赖库：`sapi-pro` 0.4.5-stable
 
 ## 常用命令
 
@@ -122,7 +122,7 @@ bun run tools:check && bun test --isolate && bun run build
 4. 提交并打 tag（版本号必须与 `bepack.config.ts` 一致）：
 
    ```bash
-   git tag v1.5.0
+   git tag v1.5.1
    git push origin master --tags
    ```
 

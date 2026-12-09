@@ -158,6 +158,12 @@ function readQuotedIds(file) {
 	return [...text.matchAll(/"([a-z0-9_]+)",/g)].map((m) => m[1]);
 }
 
+/** 按目标文件现有换行符写入，避免 CRLF 仓库产生整文件 diff */
+function writeWithEol(file, content) {
+	const eol = fs.existsSync(file) && fs.readFileSync(file, "utf8").includes("\r\n") ? "\r\n" : "\n";
+	fs.writeFileSync(file, content.replace(/\r?\n/g, eol));
+}
+
 // ---------------------------------------------------------------- 输出
 
 function log(msg) {
@@ -250,7 +256,7 @@ function cmdApply(args) {
 	section(`生成表 (${label})`);
 	const { tree, ids } = loadProject();
 	const generated = generateCategorized(tree);
-	fs.writeFileSync(P.categorized, generated);
+	writeWithEol(P.categorized, generated);
 	log(`✔ src/tables/categorized.ts 已生成（${ids.length} 个 id）`);
 
 	// default.ts 追加：只追加 new_items.json 里的新物品
@@ -271,8 +277,11 @@ function cmdApply(args) {
 		const block =
 			`\t//${label}新增\n` + toAppend.map((id) => `\t"${id}",\n`).join("");
 		const text = fs.readFileSync(P.defaultTable, "utf8");
-		if (!text.endsWith("];\n")) throw new Error("default.ts 结尾格式异常");
-		fs.writeFileSync(P.defaultTable, text.slice(0, -3) + block + "];\n");
+		if (!/];\r?\n$/.test(text)) throw new Error("default.ts 结尾格式异常");
+		writeWithEol(
+			P.defaultTable,
+			text.replace(/];\r?\n$/, "") + block + "];\n"
+		);
 		log(`✔ src/tables/default.ts 追加 ${toAppend.length} 项（//${label}新增）`);
 	} else {
 		log("没有需要追加的新物品");
@@ -306,13 +315,14 @@ function cmdCheck(args) {
 	const { tree, ids } = loadProject();
 	const generated = generateCategorized(tree);
 	const current = fs.readFileSync(P.categorized, "utf8");
-	if (generated === current) {
+	const toLf = (s) => s.replace(/\r\n/g, "\n");
+	if (toLf(generated) === toLf(current)) {
 		log("✔ categorized.ts 与 project.json 一致");
 	} else {
 		ok = false;
 		log("✘ categorized.ts 与 project.json 不一致");
 		if (args.fix) {
-			fs.writeFileSync(P.categorized, generated);
+			writeWithEol(P.categorized, generated);
 			log("  -> 已用 --fix 重新生成");
 		} else {
 			log("  -> 执行 node tools/update.ts check --fix 自动修复");
