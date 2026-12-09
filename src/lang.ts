@@ -463,6 +463,7 @@ v1.5.1(支持26.70+)
 1. 支持深冬更新（26.70）新物品
 2. 优化物品表更新工具
 3. 升级 SAPI-Pro 至 0.4.5-stable，脚本 API 依赖升至 @minecraft/server 2.12.0
+4. 修复 SAPI-Pro 0.4.5 下表单文本未按玩家语言翻译的问题（显式接入翻译器）
 
 v1.5.0(支持26.60+)
 1. 新增末影箱整理：对准末影箱输入/r 手动整理；全局配置"自动整理末影箱"默认关闭（末影箱只能逐格读取、整理较慢），需要时再开启
@@ -495,6 +496,7 @@ v1.5.1 (Supports 26.70+)
 1. Added support for Deep Freeze (26.70) items
 2. Improved the item table update tool
 3. Upgraded SAPI-Pro to 0.4.5-stable, ScriptAPI dependency bumped to @minecraft/server 2.12.0
+4. Fixed form text not following the player's language on SAPI-Pro 0.4.5 (translator is now wired explicitly)
 
 v1.5.0 (Supports 26.60+)
 1. Added ender chest sorting: use /r while aiming at an ender chest; the global "Auto-sort ender chests" option is off by default (reading an ender chest slot by slot is slower), enable it if needed
